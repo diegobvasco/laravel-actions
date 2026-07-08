@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.2](https://github.com/diegobvasco/laravel-actions/compare/v1.0.1...v1.0.2) (2026-07-08)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** update orchestra/testbench requirement ([#10](https://github.com/diegobvasco/laravel-actions/issues/10)) ([cf96626](https://github.com/diegobvasco/laravel-actions/commit/cf966263d45b8e2b2f7271590078da39cabb562d))
+* **deps:** bump actions/checkout from 6 to 7 ([#9](https://github.com/diegobvasco/laravel-actions/issues/9)) ([fbf4e82](https://github.com/diegobvasco/laravel-actions/commit/fbf4e823c1707497cd0c0d8db345bd26433030b8))
+* **deps:** bump googleapis/release-please-action from 4 to 5 ([#8](https://github.com/diegobvasco/laravel-actions/issues/8)) ([3bcfed5](https://github.com/diegobvasco/laravel-actions/commit/3bcfed50357610ebf0a61a0a96ab34d20cc781e7))
+
 ## [1.0.1](https://github.com/diegobvasco/laravel-actions/compare/v1.0.0...v1.0.1) (2026-06-28)
 
 
